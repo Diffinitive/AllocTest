@@ -17,7 +17,7 @@ macro test_noalloc(expr, test_args...)
         :(samples = 1),
         :(evals = 1),
     )
-    test_expr = Expr(:call, :iszero, ballocated)
+    test_expr = Expr(:call, :(==), ballocated, 0)
     return esc(Expr(:macrocall, Symbol("@test"), __source__, test_expr, test_args...))
 end
 
