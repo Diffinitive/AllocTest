@@ -1,0 +1,15 @@
+name = "AllocTest"
+uuid = "77614e12-ad93-43a1-bfa9-3d43097ba846"
+version = "0.1.0"
+authors = ["Jonatan Werpers <jonatan@werpers.com>"]
+
+[workspace]
+projects = ["test"]
+
+[deps]
+AllocCheck = "9b6a8646-10ed-4001-bbdc-1d2f46dfbb1a"
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+
+[compat]
+AllocCheck = "0.2.6"
+BenchmarkTools = "1.8.0"
