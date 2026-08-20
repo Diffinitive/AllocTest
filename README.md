@@ -11,6 +11,26 @@ The package exports:
 
 Note: Additionally, `@ballocated` is reexported from `BenchmarkTools`.
 
+## Installation
+
+AllocTest is registered in the Diffinitive registry. Add that registry once,
+then add the package with the Julia package manager:
+
+```julia
+import Pkg
+
+Pkg.Registry.add(url = "https://github.com/Diffinitive/diffinitive_registry")
+Pkg.add("AllocTest")
+```
+
+Alternatively, add the package directly from its repository:
+
+```julia
+import Pkg
+
+Pkg.add(url = "https://github.com/Diffinitive/AllocTest.git")
+```
+
 ## Runtime Allocation Tests
 
 Use `@test_noalloc` when you want a `Test.@test` assertion that an expression
